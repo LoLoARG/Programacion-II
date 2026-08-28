@@ -1,0 +1,4 @@
+para este ejercicio lo que podemos hacer para det si un numero primo si solo se puede dividir de forma exacta entre el 1 y él mismo.
+ Esto significa que no tiene más divisores. Por ejemplo, el 7 es primo porque solo se divide entre 1 y 7, pero el 8 no es primo porque también se divide entre 2 y 4.
+
+El pseudocodigo seria, v
